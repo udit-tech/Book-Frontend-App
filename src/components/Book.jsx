@@ -3,15 +3,14 @@ import useFetch from "../useFetch"
 
 const Book = ()=>{
 
-    const {data,loding,error}= useFetch("https://book-app-backend-eta.vercel.app/books")
+    const {data,loding,error}= useFetch("https://book-app-backend-zeta.vercel.app/books")
     const [successMessage , setSuccessMessage]=useState("")
 
     const handleDelete= async(bookID)=>{
 
         try{
 
-            const response = await fetch(`https://book-app-backend-eta.vercel.app/books/${bookID}`,
-
+            const response = await fetch(`https://book-app-backend-zeta.vercel.app/books/${bookID}`,
                 {method :"DELETE"},
             )
 
@@ -40,9 +39,9 @@ const Book = ()=>{
             <h2>All books</h2>
             <ul>
                 {
-                    data?.map((book,index)=>(
+                    data?.map((book)=>(
 
-                        <li key={index}>{book.title} <button onClick={()=> handleDelete(book._id)}>Delete</button>
+                        <li key={book._id}>{book.title} <button onClick={()=> handleDelete(book._id)}>Delete</button>
                         </li>
                     ))
                 }

@@ -2,7 +2,7 @@ import useFetch from "../useFetch";
 
 const BookTitle = ({ title }) => {
 
-    const { data, loading, error } = useFetch(`https://book-app-backend-eta.vercel.app/books/${title}`)
+    const { data, loading, error } = useFetch(`https://book-app-backend-zeta.vercel.app/books/${title}`)
 
     return data ? (
 
@@ -10,7 +10,7 @@ const BookTitle = ({ title }) => {
 
             <h2>{data.title}</h2>
             <p><b>Author :</b> {data.publishedYear}</p>
-            <p><b>Genre :  </b>{data.genre.join(", ")}</p>
+            <p><b>Genre :  </b>{data.genre.join(" ")}</p>
 
         </div>
 
