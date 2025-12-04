@@ -3,14 +3,14 @@ import useFetch from "../useFetch"
 
 const Book = ()=>{
 
-    const {data,loding,error}= useFetch("http://www.localhost:3004/books")
+    const {data,loding,error}= useFetch("https://book-app-backend-eta.vercel.app/books")
     const [successMessage , setSuccessMessage]=useState("")
 
     const handleDelete= async(bookID)=>{
 
         try{
 
-            const response = await fetch(`http://www.localhost:3004/books/${bookID}`,
+            const response = await fetch(`https://book-app-backend-eta.vercel.app/books/${bookID}`,
 
                 {method :"DELETE"},
             )

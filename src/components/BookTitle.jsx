@@ -2,7 +2,7 @@ import useFetch from "../useFetch";
 
 const BookTitle = ({ title }) => {
 
-    const { data, loading, error } = useFetch(`http://www.localhost:3004/books/${title}`)
+    const { data, loading, error } = useFetch(`https://book-app-backend-eta.vercel.app/books/${title}`)
 
     return data ? (
 
